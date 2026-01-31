@@ -1,0 +1,19 @@
+# Rendered output
+*.webp
+*.gif
+
+# OS files
+.DS_Store
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local development
+.env
+.env.local
+
+# Claude Code
+.claude/

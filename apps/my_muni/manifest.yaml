@@ -1,0 +1,6 @@
+---
+id: my-muni
+name: My Muni
+summary: Local bus times
+desc: Shows arrival times for two configurable bus routes at local stops.
+author: Tony
